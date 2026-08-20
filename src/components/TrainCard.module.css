@@ -1,0 +1,89 @@
+.card {
+  background: var(--rzd-white);
+  border: 1px solid var(--rzd-border);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--rzd-card-shadow);
+  height: 100%;
+}
+
+.card:hover {
+  border-color: var(--rzd-red);
+}
+
+.link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.banner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  min-height: 112px;
+  padding: 16px;
+  background:
+    linear-gradient(135deg, var(--rzd-red) 0%, #8f0d0d 100%);
+  color: var(--rzd-white);
+}
+
+.region {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  flex: 1;
+}
+
+.title {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.route,
+.meta {
+  margin: 0;
+  color: var(--rzd-muted);
+  font-size: 14px;
+}
+
+.price {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 4px;
+  background: var(--rzd-red);
+  color: var(--rzd-white);
+  font-weight: 700;
+}
+
+.card:hover .more {
+  background: var(--rzd-red-dark);
+}

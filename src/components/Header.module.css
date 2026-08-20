@@ -1,0 +1,49 @@
+.header {
+  background: var(--rzd-red);
+  color: var(--rzd-white);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 72px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1;
+}
+
+.subtitle {
+  font-size: 13px;
+  opacity: 0.92;
+}
+
+.nav {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.nav:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .inner {
+    min-height: 64px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+}

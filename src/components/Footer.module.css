@@ -1,0 +1,12 @@
+.footer {
+  background: var(--rzd-white);
+  border-top: 1px solid var(--rzd-border);
+  color: var(--rzd-muted);
+  font-size: 13px;
+}
+
+.inner {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+}
